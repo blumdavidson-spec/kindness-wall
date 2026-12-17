@@ -16,9 +16,9 @@
 <style>
   :root{
     /* Palette */
-    --red-deep:#780000; --red:#c1121f; --light-red: #E8D1D1;
-     --ice:#e1eef6; --panel:#f4f9fc;
-    --navy:#003049; --navy-ink:#00131f; --steel:#BACCD6; --metal :#C1C1D4;
+    --red-deep:#4D0000; --red :#CC0000 ; --light-red: #EDC0C0;
+     --ice:#e1eef6; --panel:#f4f9fc;--dusk-red: #E8D1D1;
+    --navy:#000240; --navy-ink:#00131f; --steel: #7E7F9E; --metal :#C1C1D4;
     --radius:18px;
     --font: aquavit, "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   }
@@ -112,9 +112,10 @@
   .note.memory,.note.kind,.note.thought{color:var(--ice)}
   .tag{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
   .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
-  .note.thanks .tag{color:var(--red-deep)}
-  .note.memory .tag,.note.kind .tag{color:var(--navy-ink)}
+  .note.thanks .tag{color:var(--navy-ink)}
+  .note.memory .tag,.note.kind .tag{color:var(--navy)}
   .note.thought .tag{color:var(--steel)}
+  .note.thought .tag{color:}
   .to{font-family:var(--font);font-weight:800;font-size:1.1rem;margin:6px 0 2px;overflow-wrap:anywhere}
   .body{white-space:pre-wrap;word-wrap:break-word;font-size:1.02rem;margin:6px 0 10px}
   .foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.85rem;border-top:1px dashed rgba(0,48,73,.3);padding-top:8px;color:rgba(0,48,73,.9)}
