@@ -111,7 +111,7 @@
     .note.thanks{ --note-bg:#E1EEF6; --note-text:#0B2A8A; --note-tag:#0B2A8A }
   .note.memory{ --note-bg:#E1EEF6; --note-text:#BE0000; --note-tag:#BE0000 }
   .note.kind{   --note-bg:#E1EEF6; --note-text:#5E0A1E; --note-tag:#5E0A1E }
-  .tag{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--note-tag)}
+  .tag{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--note-tag)}
   .tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
   .to{font-family:var(--font);font-weight:800;font-size:1.1rem;margin:6px 0 2px;overflow-wrap:anywhere}
   .body{white-space:pre-wrap;word-wrap:break-word;font-size:1.02rem;margin:6px 0 10px}
@@ -154,15 +154,15 @@
       <label for="to">To <span class="opt">(optional) — a teacher, staff member, team or class</span></label>
       <input id="to" maxlength="60" placeholder="e.g. Diego, the security team, Rabbi Lieberman..." autocomplete="off">
 
-      <label for="message">Your message</label>
-      <textarea id="message" maxlength="500" placeholder="Thank you for always…"></textarea>
+      <label for="message">Your message <span class="opt">(required)</span></label>
+      <textarea id="message" required aria-required="true" maxlength="500" placeholder="Thank you for always…"></textarea>
       <div class="row"><span>Keep it kind. Notes go up for everyone to see.</span><span id="counter">0 / 500</span></div>
 
       <label for="name">Your name <span class="opt">(optional — leave blank to stay anonymous)</span></label>
       <input id="name" maxlength="40" placeholder="Anonymous" autocomplete="off">
 
       <div class="actions">
-        <span class="hint">Anyone can report a note that isn't kind, and reported notes get hidden.</span>
+        <span class="hint">Anyone can report a note that isn't kind. Reported notes get hidden.</span>
         <button class="btn" id="post" type="button">Post message</button>
       </div>
       <div class="msg" id="formMsg" role="status"></div>
